@@ -1,0 +1,32 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  background: #f2efe6;
+}
+
+.container {
+  display: flex;
+  border: 3px solid #56734e;
+  padding: 20px;
+
+  flex-direction: row;
+  gap: 20px;
+  align-items: center;
+}
+
+.box {
+  width: 80px;
+  height: 80px;
+  background: #56734e;
+  color: white;
+  display: grid;
+  place-items: center;
+}
